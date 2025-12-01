@@ -1,0 +1,91 @@
+
+*** Running vivado
+    with args -log RISCVMulticiclo.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source RISCVMulticiclo.tcl -notrace
+
+
+ECHO est  desactivado.
+ECHO est  desactivado.
+
+****** Vivado v2023.1 (64-bit)
+  **** SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+  **** IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+  **** SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source RISCVMulticiclo.tcl -notrace
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 434.875 ; gain = 163.551
+Command: link_design -top RISCVMulticiclo -part xck24-ubva530-2LV-c
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xck24-ubva530-2LV-c
+WARNING: [Device 21-9] Clock region file  is not available
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/RISC-V_Multiciclo_A2YModoDepuracion.gen/sources_1/ip/clk_100Mhz_to_10Mhz/clk_100Mhz_to_10Mhz.dcp' for cell 'divisor_reloj'
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 1409.836 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 278 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2023.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+CRITICAL WARNING: [Device 21-2168] Failed to load clock programmable delays in NTD flow
+WARNING: [Opt 31-32] Removing redundant IBUF since it is not being driven by a top-level port. divisor_reloj/inst/clkin1_ibufg 
+Resolution: The tool has removed redundant IBUF. To resolve this warning, check for redundant IBUF in the input design.
+WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'divisor_reloj/clk_in1' is not directly connected to top level port. Synthesis is ignored for IBUF_LOW_PWR but preserved for implementation.
+Parsing XDC File [c:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/RISC-V_Multiciclo_A2YModoDepuracion.gen/sources_1/ip/clk_100Mhz_to_10Mhz/clk_100Mhz_to_10Mhz_board.xdc] for cell 'divisor_reloj/inst'
+CRITICAL WARNING: [Constraints 18-638] Undefined BOARD_PART property for current project while applying board-derived constraints. [c:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/RISC-V_Multiciclo_A2YModoDepuracion.gen/sources_1/ip/clk_100Mhz_to_10Mhz/clk_100Mhz_to_10Mhz_board.xdc:3]
+Resolution: Please set the correct BOARD_PART property for the current project and reapply the constraints.
+Finished Parsing XDC File [c:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/RISC-V_Multiciclo_A2YModoDepuracion.gen/sources_1/ip/clk_100Mhz_to_10Mhz/clk_100Mhz_to_10Mhz_board.xdc] for cell 'divisor_reloj/inst'
+Parsing XDC File [c:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/RISC-V_Multiciclo_A2YModoDepuracion.gen/sources_1/ip/clk_100Mhz_to_10Mhz/clk_100Mhz_to_10Mhz.xdc] for cell 'divisor_reloj/inst'
+CRITICAL WARNING: [Common 17-577] Internal error: Cannot run timing on a non-timing device [c:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/RISC-V_Multiciclo_A2YModoDepuracion.gen/sources_1/ip/clk_100Mhz_to_10Mhz/clk_100Mhz_to_10Mhz.xdc:57]
+Finished Parsing XDC File [c:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/RISC-V_Multiciclo_A2YModoDepuracion.gen/sources_1/ip/clk_100Mhz_to_10Mhz/clk_100Mhz_to_10Mhz.xdc] for cell 'divisor_reloj/inst'
+Parsing XDC File [C:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/ficheros/Basys3_Master.xdc]
+CRITICAL WARNING: [Common 17-69] Command failed: 'W5' is not a valid site or package pin name. [C:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/ficheros/Basys3_Master.xdc:7]
+CRITICAL WARNING: [Common 17-69] Command failed: 'R2' is not a valid site or package pin name. [C:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/ficheros/Basys3_Master.xdc:42]
+CRITICAL WARNING: [Common 17-69] Command failed: 'W7' is not a valid site or package pin name. [C:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/ficheros/Basys3_Master.xdc:82]
+CRITICAL WARNING: [Common 17-69] Command failed: 'W6' is not a valid site or package pin name. [C:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/ficheros/Basys3_Master.xdc:84]
+CRITICAL WARNING: [Vivado 12-1411] Cannot set LOC property of ports, Site location (PS8_X0Y0) is not valid for the shape with the following elements: 
+display_OBUF[2]_inst
+display[2]
+ [C:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/ficheros/Basys3_Master.xdc:86]
+CRITICAL WARNING: [Vivado 12-1411] Cannot set LOC property of ports, Site location (PS8_X0Y0) is not valid for the shape with the following elements: 
+display_OBUF[3]_inst
+display[3]
+ [C:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/ficheros/Basys3_Master.xdc:88]
+CRITICAL WARNING: [Vivado 12-1411] Cannot set LOC property of ports, Site location (PS8_X0Y0) is not valid for the shape with the following elements: 
+display_OBUF[6]_inst
+display[6]
+ [C:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/ficheros/Basys3_Master.xdc:94]
+CRITICAL WARNING: [Common 17-69] Command failed: 'W4' is not a valid site or package pin name. [C:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/ficheros/Basys3_Master.xdc:106]
+CRITICAL WARNING: [Common 17-69] Command failed: 'U18' is not a valid site or package pin name. [C:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/ficheros/Basys3_Master.xdc:111]
+CRITICAL WARNING: [Common 17-69] Command failed: 'W19' is not a valid site or package pin name. [C:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/ficheros/Basys3_Master.xdc:115]
+Finished Parsing XDC File [C:/Users/Alex/Downloads/ApuntesTOCpr6/ApuntesTOCpr6/RISC-V_Multiciclo_A2YModoDepuracion/ficheros/Basys3_Master.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+CRITICAL WARNING: [Device 21-2168] Failed to load clock programmable delays in NTD flow
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1478.941 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 4 instances were transformed.
+  IBUF => IBUF (IBUFCTRL, INBUF): 4 instances
+
+8 Infos, 3 Warnings, 14 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1478.941 ; gain = 969.707
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xck24'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xck24'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.772 . Memory (MB): peak = 1502.922 ; gain = 23.980
+
+Starting Cache Timing Information Task
+Ending Cache Timing Information Task | Checksum: 77ab096f
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1502.922 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+13 Infos, 3 Warnings, 14 Critical Warnings and 1 Errors encountered.
+opt_design failed
+ERROR: [Common 17-577] Internal error: Cannot run timing on a non-timing device
+INFO: [Common 17-206] Exiting Vivado at Mon Dec  1 23:21:01 2025...
